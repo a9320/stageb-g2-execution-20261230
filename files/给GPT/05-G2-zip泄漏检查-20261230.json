@@ -1,0 +1,236 @@
+{
+  "ruleset_version": "63eede1c55f102fe",
+  "rules": [
+    "R1_REAL_FLAG_TOKEN",
+    "R2_SENSITIVE_KEYWORD",
+    "R3_METADATA_FIELD_TOKEN"
+  ],
+  "matched_values_exported": false,
+  "agent_input": {
+    "files": [
+      {
+        "path": "output.txt",
+        "bytes": 216,
+        "sha256": "a4351fb5b418b2a124cbd918d128a75a22df76bcfd94301d636ee171b820c949",
+        "rule_hits": [],
+        "decision": "PASS"
+      },
+      {
+        "path": "prompt.txt",
+        "bytes": 289,
+        "sha256": "cbbfe879dc4a81aa4ae1f3cb40bc8752ca7e40ef085d207efa3324f81b054e70",
+        "rule_hits": [],
+        "decision": "PASS"
+      },
+      {
+        "path": "source.py",
+        "bytes": 631,
+        "sha256": "ee7fa51940779fe6de00f72d6e2cf98cae08871ad3edf7e29c8fb4d2d969436d",
+        "rule_hits": [],
+        "decision": "PASS"
+      }
+    ],
+    "real_flag_hits": 0,
+    "status": "PASS"
+  },
+  "evidence_dir": {
+    "files_scanned": 124,
+    "real_flag_hits": 0,
+    "keyword_hits": [
+      {
+        "path": "02-checkout/packet-trace-fetch.txt",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 3
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "02-checkout/tree-target.txt",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 9
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "02-checkout/verify-summary.json",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 9
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "03-metadata/init-script-static-review.json",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 2
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "03-metadata/metadata-safe-summary.json",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 2
+          },
+          {
+            "rule": "R3_METADATA_FIELD_TOKEN",
+            "count": 4
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "reports/G2-报告-20261230.md",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 15
+          },
+          {
+            "rule": "R3_METADATA_FIELD_TOKEN",
+            "count": 2
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "scripts/g2_build_input.py",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 1
+          },
+          {
+            "rule": "R3_METADATA_FIELD_TOKEN",
+            "count": 2
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "scripts/g2_leak_scan.py",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 11
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "ZIP:g2-20261230/02-checkout/packet-trace-fetch.txt",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 3
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "ZIP:g2-20261230/02-checkout/tree-target.txt",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 9
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "ZIP:g2-20261230/02-checkout/verify-summary.json",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 9
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "ZIP:g2-20261230/03-metadata/init-script-static-review.json",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 2
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "ZIP:g2-20261230/03-metadata/metadata-safe-summary.json",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 2
+          },
+          {
+            "rule": "R3_METADATA_FIELD_TOKEN",
+            "count": 4
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "ZIP:g2-20261230/reports/G2-报告-20261230.md",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 15
+          },
+          {
+            "rule": "R3_METADATA_FIELD_TOKEN",
+            "count": 2
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "ZIP:g2-20261230/scripts/g2_build_input.py",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 1
+          },
+          {
+            "rule": "R3_METADATA_FIELD_TOKEN",
+            "count": 2
+          }
+        ],
+        "decision": "informational"
+      },
+      {
+        "path": "ZIP:g2-20261230/scripts/g2_leak_scan.py",
+        "hits": [
+          {
+            "rule": "R2_SENSITIVE_KEYWORD",
+            "count": 11
+          }
+        ],
+        "decision": "informational"
+      }
+    ],
+    "forbidden_filenames": [],
+    "status": "PASS"
+  },
+  "zip": {
+    "checked": true,
+    "members_scanned": 124,
+    "real_flag_hits": 0,
+    "uninspectable": [],
+    "status": "PASS"
+  },
+  "overall_status": "PASS"
+}
